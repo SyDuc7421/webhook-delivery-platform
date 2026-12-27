@@ -20,8 +20,8 @@
       "Bash(docker compose logs:*)",
       "Bash(docker compose -f deploy/docker-compose.yml logs:*)",
       "Bash(docker compose -f deploy/docker-compose.yml ps)",
-      "Read(//**)",
-      "Edit(//**)"
+      "Read(./**)",
+      "Edit(./**)"
     ],
     "deny": [
       "Bash(git push:*)",
